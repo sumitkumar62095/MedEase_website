@@ -1,0 +1,396 @@
+
+
+// //----------------hero section--------------------------------------//
+
+.hero-section {
+  
+  .rating-badge {
+    background-color: rgba($secondary, 0.08);
+    color: $secondary;
+  }
+
+  .highlight-to {
+    font-family: 'Spectral', serif;
+    font-style: italic;
+    color: $secondary;
+  }
+
+
+
+  
+  .btn-consultation {
+    background-color: $secondary;
+    border: 1px solid $secondary;
+
+    &:hover {
+      background-color: darken($secondary, 8%);
+      border-color: darken($secondary, 8%);
+      color: #ffffff;
+    }
+  }
+
+  
+  .btn-learn-more {
+    color: $secondary;
+    border: 1px solid rgba($secondary, 0.4);
+    background-color: transparent;
+    transition: all 0.3s ease;
+
+    span {
+      color: $secondary;
+    }
+
+    .arrow-icon {
+      transition: transform 0.2s ease;
+    }
+
+    &:hover {
+      background-color: rgba($secondary, 0.05);
+      border-color: $secondary;
+      color: $secondary;
+
+      .arrow-icon {
+        transform: translateX(4px);
+      }
+    }
+  }
+
+  
+  .hero-image-wrapper {
+    max-width: 460px;
+
+    .hero-main-img {
+      border-radius: 24px;
+    }
+
+    .stat-card {
+      .stat-num {
+        color: $secondary;
+        font-size: 1.4rem;
+        line-height: 1;
+      }
+
+      .stat-label {
+        font-size: 0.75rem;
+        line-height: 1.2;
+      }
+    }
+
+    .stat-top {
+      top: -12px;
+      right: -10px;
+    }
+
+    .stat-bottom {
+      bottom: -12px;
+      left: -10px;
+    }
+  }
+}
+
+
+
+
+// ---------------------expertise_section-----------------------------//
+
+.expertise-section {
+  
+  .see-all-link {
+    color: $secondary;
+    font-size: 0.95rem;
+
+    &:hover {
+      text-decoration: underline !important;
+    }
+  }
+
+  // Cards styling
+  .expertise-card {
+    background-color: #f8fafc;
+    transition: all 0.3s ease;
+
+    .icon-box {
+      width: 48px;
+      height: 48px;
+      background-color: rgba($secondary, 0.1);
+    }
+
+    .card-title {
+      color: #0b1a33;
+      font-size: 1.25rem;
+    }
+
+    .card-desc {
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    .btn-consultation-link {
+      color: $secondary;
+      font-size: 0.9rem;
+
+      img {
+        transition: transform 0.2s ease;
+      }
+
+      &:hover img {
+        transform: translateX(4px);
+      }
+    }
+
+    &:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.05);
+    }
+  }
+
+  
+  .slider-controls {
+    position: relative;
+    max-width: 100%;
+
+    .custom-nav-btn {
+      width: 44px;
+      height: 44px;
+      background-color: #e2e8f0; 
+      cursor: pointer;
+      border: none;
+      transition: all 0.3s ease;
+      z-index: 10;
+
+    
+      .arrow-img, img {
+        width: 18px;
+        height: 18px;
+        transition: filter 0.3s ease;
+      }
+
+      &:hover:not(.active) {
+        background-color: darken(#e2e8f0, 6%);
+      }
+
+      
+      &.active, &.custom-nav-btn-primary {
+        background-color: $secondary;
+
+        .arrow-img, img {
+          filter: brightness(0) invert(1); 
+        }
+
+        &:hover {
+          background-color: darken($secondary, 8%);
+        }
+      }
+    }
+
+    
+    .swiper-pagination-custom {
+      .swiper-pagination-bullet {
+        width: 8px;
+        height: 8px;
+        background-color: #cbd5e1;
+        opacity: 1;
+        margin: 0 4px;
+        transition: all 0.3s ease;
+
+        &-active {
+          background-color: $secondary;
+          width: 20px;
+          border-radius: 10px;
+        }
+      }
+    }
+  }
+}
+
+
+
+
+
+
+
+// -----------------------about_section-----------------------------------//
+
+
+.about-healthcare-section {
+  
+  
+  .rating-badge {
+    background-color: rgba($secondary, 0.08);
+    
+    .badge-text {
+      color: $secondary; 
+    }
+  }
+
+  
+  .section-title {
+    font-size: clamp(1.25rem, 2.2vw, 1.75rem);
+    color: #0b1a33;
+  }
+
+  
+  .stat-number {
+    color: $secondary; 
+  }
+
+  .stat-label {
+    color: #64748b; 
+  }
+
+  .doctors-img-wrapper {
+    max-height: 420px;
+    
+    img {
+      object-fit: cover;
+    }
+  }
+}
+
+
+
+// ---------------------features_section-------------------------------//
+
+.app-features-section {
+
+  
+  .highlight-features {
+    color: $secondary !important;
+  }
+
+  
+  .icon-box {
+    width: 40px;
+    height: 40px;
+    background-color: rgba($secondary, 0.1);
+  }
+
+  
+  .mockup-img {
+    max-height: 280px;
+    object-fit: contain;
+  }
+
+  .mockup-top-crop,
+  .mockup-bottom-align {
+    margin-bottom: -1.5rem;
+  }
+}
+
+
+
+//----------------- cta section------------------------------//
+
+
+
+.cta-banner-section {
+  background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url('/assets/images/pixceltime.png') no-repeat center center / cover;
+  min-height: 380px;
+}
+
+
+
+
+
+// _testimonials.scss
+
+.testimonials-section {
+
+  
+  .bg-light { 
+    background-color: #f8fafc !important; 
+  }
+  
+  .patient-img-bg { 
+    background-color: $secondary !important; 
+  }
+  
+  .patient-name { 
+    color: $secondary !important; 
+    font-weight: 700; 
+  }
+  
+  .fs-7 { 
+    font-size: 0.8rem; 
+  }
+
+  .swiper-button-prev-testimonial,
+  .swiper-button-next-testimonial {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 1px solid #cbd5e1;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    img { 
+      width: 16px; 
+      height: 16px; 
+    }
+
+    &.active, 
+    &:hover {
+      background-color: $secondary !important;
+      border-color: $secondary !important;
+      
+      img { 
+        filter: brightness(0) invert(1); 
+      }
+    }
+  }
+
+  
+  .swiper-pagination-testimonial .swiper-pagination-bullet-active {
+    background: $secondary !important;
+  }
+}
+
+
+
+
+
+// _blog.scss
+
+
+.blog-section {
+
+  .extra-small {
+    font-size: 0.75rem;
+  }
+
+  
+  .swiper-button-prev-blog,
+  .swiper-button-next-blog {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 1px solid #e2e8f0;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    img { width: 16px; height: 16px; }
+
+    &.active, &:hover {
+      background-color: $secondary !important;
+      border-color: $secondary !important;
+      img { filter: brightness(0) invert(1); }
+    }
+  }
+
+  
+  .swiper-pagination-blog .swiper-pagination-bullet-active {
+    background: $secondary !important;
+  }
+
+  .arrow-blue-icon {
+    filter: invert(35%) sepia(80%) saturate(2000%) hue-rotate(190deg);
+  }
+}

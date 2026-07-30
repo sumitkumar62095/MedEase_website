@@ -1,0 +1,16 @@
+
+@import './variables';
+
+body {
+  font-family: $font-family-base;
+  font-size: $font-size-base;
+  color: $success;            
+  background-color: $info;   
+   
+}
+
+@import './header';
+@import 'footer';
+
+
+
